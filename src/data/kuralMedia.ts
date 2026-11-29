@@ -45,6 +45,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   101: { youtubeUrl: 'https://youtube.com/shorts/WyoeE21VdDA', youtubeTitle: 'செய்யாமல் செய்த உதவிக்கு வையகமும் — இசையில் குறள் 101' },
   102: { youtubeUrl: 'https://youtube.com/shorts/s_oijJp6Kvo', youtubeTitle: 'காலத்தி னாற்செய்த நன்றி சிறிதெனினும் — இசையில் குறள் 102' },
   111: { youtubeUrl: 'https://youtube.com/shorts/E371SHYTRus', youtubeTitle: 'தகுதி எனவொன்று நன்றே பகுதியால் — இசையில் குறள் 111' },
+  112: { youtubeUrl: 'https://youtube.com/shorts/_F7KFTVJZAA', youtubeTitle: 'செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி — இசையில் குறள் 112' },
   121: { youtubeUrl: 'https://youtube.com/shorts/V-P8cn9tSxQ', youtubeTitle: 'அடக்கம் அமரருள் உய்க்கும் அடங்காமை — இசையில் குறள் 121' },
   122: { youtubeUrl: 'https://youtube.com/shorts/sxxfWCkurhA', youtubeTitle: 'காக்க பொருளா அடக்கத்தை ஆக்கம் — இசையில் குறள் 122' },
   131: { youtubeUrl: 'https://youtube.com/shorts/wz4rZfue2us', youtubeTitle: 'ஒழுக்கம் விழுப்பந் தரலான் ஒழுக்கம் — இசையில் குறள் 131' },
