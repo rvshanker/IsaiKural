@@ -34,6 +34,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   60: { youtubeUrl: 'https://youtube.com/shorts/mXOCD4iSLwk', youtubeTitle: 'மங்கலம் என்ப மனைமாட்சி மற்று அதன் — இசையில் குறள் 60' },
   61: { youtubeUrl: 'https://youtube.com/shorts/e31RxHBB_aQ', youtubeTitle: 'பெறுமவற்றுள் யாமறிவது இல்லை அறிவறிந்த — இசையில் குறள் 61' },
   66: { youtubeUrl: 'https://youtube.com/shorts/_tVi7eSnoQA', youtubeTitle: 'குழல்இனிது யாழ்இனிது என்பதம் மக்கள் — இசையில் குறள் 66' },
+  71: { youtubeUrl: 'https://youtube.com/shorts/h4h3wRlWCmA', youtubeTitle: 'அன்பிற்கும் உண்டோ அடைக்குந்தாழ் ஆர்வலர் — இசையில் குறள் 71' },
   72: { youtubeUrl: 'https://youtube.com/shorts/qChLIRzaImA', youtubeTitle: 'அன்பிலார் எல்லாம் தமக்குரியர் அன்புடையார் — இசையில் குறள் 72' },
   73: { youtubeUrl: 'https://youtube.com/shorts/g7sPb-wn7b8', youtubeTitle: 'அன்போடு இயைந்த வழக்கென்ப ஆருயிர்க்கு — இசையில் குறள் 73' },
   85: { youtubeUrl: 'https://youtube.com/shorts/hg-fYar-rCg', youtubeTitle: 'வித்தும் இடல்வேண்டும் கொல்லோ விருந்தோம்பி — இசையில் குறள் 85' },
