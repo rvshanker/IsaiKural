@@ -53,6 +53,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   141: { youtubeUrl: 'https://youtu.be/NtlPDT3Qb64', youtubeTitle: 'பிறன்பொருளாள் பெட்டொழுகும் பேதைமை ஞாலத்து அறம்பொருள் கண்டார்கண் இல்' },
   143: { youtubeUrl: 'https://youtube.com/shorts/EQ2shSYv_QY', youtubeTitle: 'விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில் — இசையில் குறள் 143' },
   151: { youtubeUrl: 'https://youtube.com/shorts/6w2QYwddoDY', youtubeTitle: 'அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை — இசையில் குறள் 151' },
+  152: { youtubeUrl: 'https://youtube.com/shorts/oHCyaQRJ-ts', youtubeTitle: 'பொறுத்தல் இறப்பினை என்றும் அதனை — இசையில் குறள் 152' },
   162: { youtubeUrl: 'https://youtube.com/shorts/f-zNvD0i64w', youtubeTitle: 'விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும் — இசையில் குறள் 162' },
   171: { youtubeUrl: 'https://youtube.com/shorts/-BlFw0Hu6r4', youtubeTitle: 'நடுவின்றி நன்பொருள் வெஃகின் குடிபொன்றிக் — இசையில் குறள் 171' },
   181: { youtubeUrl: 'https://youtube.com/shorts/rlh3l7PtzcI', youtubeTitle: 'அறங்கூறான் அல்ல செயினும் ஒருவன் — இசையில் குறள் 181' },
