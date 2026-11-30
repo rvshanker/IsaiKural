@@ -49,6 +49,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   121: { youtubeUrl: 'https://youtube.com/shorts/V-P8cn9tSxQ', youtubeTitle: 'அடக்கம் அமரருள் உய்க்கும் அடங்காமை — இசையில் குறள் 121' },
   122: { youtubeUrl: 'https://youtube.com/shorts/sxxfWCkurhA', youtubeTitle: 'காக்க பொருளா அடக்கத்தை ஆக்கம் — இசையில் குறள் 122' },
   131: { youtubeUrl: 'https://youtube.com/shorts/wz4rZfue2us', youtubeTitle: 'ஒழுக்கம் விழுப்பந் தரலான் ஒழுக்கம் — இசையில் குறள் 131' },
+  132: { youtubeUrl: 'https://youtube.com/shorts/5T9c6m2Cze8', youtubeTitle: 'பரிந்தோம்பிக் காக்க ஒழுக்கம் — இசையில் குறள் 132' },
   141: { youtubeUrl: 'https://youtu.be/NtlPDT3Qb64', youtubeTitle: 'பிறன்பொருளாள் பெட்டொழுகும் பேதைமை ஞாலத்து அறம்பொருள் கண்டார்கண் இல்' },
   143: { youtubeUrl: 'https://youtube.com/shorts/EQ2shSYv_QY', youtubeTitle: 'விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில் — இசையில் குறள் 143' },
   151: { youtubeUrl: 'https://youtube.com/shorts/6w2QYwddoDY', youtubeTitle: 'அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை — இசையில் குறள் 151' },
