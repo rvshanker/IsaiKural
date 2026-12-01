@@ -139,7 +139,12 @@ export default function App() {
   const language = 'ta' as const;
 
   // Modals state
-  const [selectedDetailKural, setSelectedDetailKural] = useState<Kural | null>(null);
+  const [selectedDetailKural, setSelectedDetailKural] = useState<Kural | null>(() => {
+    // Kural pages (isaikural.com/kural/391) open that Kural straight away
+    const m = typeof window !== 'undefined' ? window.location.pathname.match(/^\/kural\/(\d+)\/?$/) : null;
+    const n = m ? parseInt(m[1], 10) : 0;
+    return n >= 1 && n <= 1330 ? getKuralByNumber(n) : null;
+  });
   const [videoModalKural, setVideoModalKural] = useState<Kural | null>(null);
   const [imageModalKural, setImageModalKural] = useState<Kural | null>(null);
   const [editingKural, setEditingKural] = useState<Kural | null>(null);
@@ -273,6 +278,15 @@ export default function App() {
   }, [allAvailableKurals, activePaal, activeAthikaram, mediaFilter, searchQuery, bookmarks, route, selectedIyalFilter]);
 
   // Switching இயல் starts the list from the top again
+  // The address bar shows the open Kural's own page (/kural/391), so copying the link shares that Kural
+  useEffect(() => {
+    if (isNativeApp) return;
+    const want = selectedDetailKural ? `/kural/${selectedDetailKural.number}` : null;
+    const path = window.location.pathname;
+    if (want && path !== want) window.history.replaceState(window.history.state, '', want + window.location.hash);
+    else if (!want && path.startsWith('/kural/')) window.history.replaceState(window.history.state, '', '/' + window.location.hash);
+  }, [selectedDetailKural]);
+
   useEffect(() => {
     setVisibleCount(20);
   }, [selectedIyalFilter]);
