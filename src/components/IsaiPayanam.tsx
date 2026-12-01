@@ -44,18 +44,17 @@ const WidePlayer: React.FC<{ first: Kural; more: Kural[]; go: (hash: string) => 
   const embed = getYouTubeEmbedUrl(url);
   const upright = isShort(url);
   const list = [first, ...more.filter((k) => k.number !== first.number)];
-  const phoneCount = 6;
   const choose = (k: Kural) => {
     setCurrent(k);
     setPlaying(true);
   };
 
   return (
-    <div className="mt-4 lg:mt-5 grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-center lg:items-start lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-3 sm:gap-5 lg:gap-x-6 lg:gap-y-4">
+    <div className="mt-4 lg:mt-5 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-start gap-3 sm:gap-5 lg:gap-x-6 lg:gap-y-4">
       {/* Player (left third). YouTube loads only after a tap, so the home page stays quick. */}
       <div
         className={`lg:row-span-2 relative mx-auto w-full rounded-[14px] overflow-hidden bg-black border border-[#E3B866]/30 shadow-[0_10px_30px_rgba(0,0,0,0.35)] ${
-          upright ? 'aspect-[9/16] max-w-[300px]' : 'aspect-video'
+          upright ? 'aspect-[9/16] max-w-[min(60vw,240px)] lg:max-w-[300px]' : 'aspect-video'
         }`}
       >
         {playing && embed ? (
@@ -80,11 +79,11 @@ const WidePlayer: React.FC<{ first: Kural; more: Kural[]; go: (hash: string) => 
       </div>
 
       {/* Words + more songs (right two-thirds) */}
-      <div className="min-w-0">
-        <span className="block text-[13px] font-semibold text-[#E3B866]">
+      <div className="min-w-0 text-center lg:text-left">
+        <span className="hidden lg:block text-[13px] font-semibold text-[#E3B866]">
           {current.number === first.number ? 'இன்றைய பாடல்' : 'இப்போது'} · {current.paal}
         </span>
-        <p className="font-tamil-serif text-[14.5px] sm:text-[18px] lg:text-[21px] xl:text-[23px] font-semibold leading-[1.55] text-[#FBF6EA] mt-1">
+        <p className="font-tamil-serif text-[16px] sm:text-[18px] lg:text-[21px] xl:text-[23px] font-semibold leading-[1.55] text-[#FBF6EA] mt-1">
           {current.line1}
           <br />
           {current.line2}
@@ -93,35 +92,56 @@ const WidePlayer: React.FC<{ first: Kural; more: Kural[]; go: (hash: string) => 
           குறள் {current.number} — {current.athikaramTamil}
         </span>
         {current.commentaries.muVa && <p className="hidden sm:block mt-3 text-[15px] leading-relaxed text-[#D9E4DD] line-clamp-3">{current.commentaries.muVa}</p>}
-        <button onClick={() => go(`#/video/${current.number}`)} className="mt-2 inline-flex items-center gap-1.5 text-[13px] lg:text-[14px] font-semibold text-[#F3D58E] hover:text-white cursor-pointer">
+        <button onClick={() => go(`#/video/${current.number}`)} className="hidden lg:inline-flex mt-2 items-center gap-1.5 text-[14px] font-semibold text-[#F3D58E] hover:text-white cursor-pointer">
           முழு விளக்கம்<span className="hidden lg:inline"> · Full meaning</span> <ArrowRight className="w-4 h-4" />
         </button>
 
       </div>
 
-      {/* More songs: below the player on phones, under the words on wide screens */}
-      <div className="col-span-2 lg:col-span-1 min-w-0">
-        <div className="text-[12.5px] lg:text-[13px] font-semibold text-[#B9CFC2]">மேலும் பாடல்கள்<span className="hidden lg:inline"> · More songs</span></div>
-        <div className="mt-2 grid grid-cols-2 gap-1.5 lg:gap-2">
-          {list.map((k, n) => {
+      {/* Phones: just two more songs as pictures */}
+      <div className="lg:hidden grid grid-cols-2 gap-3 mt-1">
+        {list
+          .filter((k) => k.number !== current.number)
+          .slice(0, 2)
+          .map((k) => (
+            <button
+              key={k.number}
+              onClick={() => choose(k)}
+              className="relative aspect-[5/4] rounded-[12px] overflow-hidden bg-[#10261F] border border-[#E3B866]/25 cursor-pointer"
+            >
+              <Cover url={k.media?.youtubeUrl} />
+              <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+              <span className="absolute inset-0 m-auto w-10 h-10 rounded-full bg-[#16392E]/75 border-[1.5px] border-[#F3D58E] flex items-center justify-center">
+                <Play className="w-4 h-4 ml-0.5 text-[#F3D58E] fill-[#F3D58E]" />
+              </span>
+              <span className="absolute bottom-2 inset-x-0 text-center text-[14px] font-bold text-white">குறள் {k.number}</span>
+            </button>
+          ))}
+      </div>
+
+      {/* Wide screens: six more songs under the words */}
+      <div className="hidden lg:block min-w-0">
+        <div className="text-[13px] font-semibold text-[#B9CFC2]">மேலும் பாடல்கள் · More songs</div>
+        <div className="mt-2 grid grid-cols-2 gap-2">
+          {list.map((k) => {
             const on = k.number === current.number;
             return (
               <button
                 key={k.number}
                 onClick={() => choose(k)}
-                className={`${n >= phoneCount ? 'hidden lg:flex' : 'flex'} items-center gap-2 lg:gap-3 text-left rounded-[10px] lg:rounded-[12px] p-1.5 lg:p-2 border transition-colors cursor-pointer min-w-0 ${
+                className={`flex items-center gap-3 text-left rounded-[12px] p-2 border transition-colors cursor-pointer min-w-0 ${
                   on ? 'bg-[#E3B866]/15 border-[#E3B866]/80' : 'bg-black/15 border-[#E3B866]/20 hover:border-[#E3B866]/60'
                 }`}
               >
-                <span className="relative w-7 h-10 lg:w-10 lg:h-14 shrink-0 rounded-md overflow-hidden bg-[#10261F]">
+                <span className="relative w-10 h-14 shrink-0 rounded-md overflow-hidden bg-[#10261F]">
                   <Cover url={k.media?.youtubeUrl} />
                   <span className="absolute inset-0 flex items-center justify-center bg-black/25">
                     <Play className="w-4 h-4 text-[#F3D58E] fill-[#F3D58E]" />
                   </span>
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[13px] lg:text-[14.5px] font-bold text-[#FBF6EA]">குறள் {k.number}</span>
-                  <span className="block text-[11.5px] lg:text-[12.5px] text-[#B9CFC2] truncate">{k.athikaramTamil}</span>
+                  <span className="block text-[14.5px] font-bold text-[#FBF6EA]">குறள் {k.number}</span>
+                  <span className="block text-[12.5px] text-[#B9CFC2] truncate">{k.athikaramTamil}</span>
                 </span>
               </button>
             );
@@ -149,7 +169,7 @@ export const IsaiPayanam: React.FC<IsaiPayanamProps> = ({ dailyKural, videoKural
           <Music2 className="w-9 h-9 sm:w-10 sm:h-10 shrink-0 text-[#E3B866]" strokeWidth={1.7} />
           <div className="min-w-0">
             <h2 id="isai-payanam" className="font-tamil-sans text-[21px] sm:text-[28px] font-bold tracking-tight text-[#F3D58E] leading-tight">இசைப் பயணம்</h2>
-            <p className="text-[13.5px] text-[#B9CFC2]">குறள்களை இசையில் அனுபவியுங்கள் · {videoKurals.length} பாடல்கள்</p>
+            <p className="text-[13.5px] text-[#B9CFC2]"><span className="hidden sm:inline">குறள்களை இசையில் அனுபவியுங்கள் · </span>{videoKurals.length} பாடல்கள்</p>
           </div>
         </div>
         <button onClick={() => go('#/videos')} className="hidden sm:inline-flex items-center gap-2 text-[15px] font-semibold text-[#F3D58E] hover:text-white cursor-pointer">
@@ -159,7 +179,7 @@ export const IsaiPayanam: React.FC<IsaiPayanamProps> = ({ dailyKural, videoKural
 
       {song && <WidePlayer first={song} more={wideMore} go={go} />}
 
-      <button onClick={() => go('#/videos')} className="sm:hidden mt-3 inline-flex items-center gap-2 text-[15px] font-semibold text-[#F3D58E] cursor-pointer">
+      <button onClick={() => go('#/videos')} className="sm:hidden mt-4 w-full inline-flex justify-center items-center gap-2 rounded-full py-2.5 text-[15px] font-semibold text-[#1A1A14] bg-[#E3B866] cursor-pointer">
         அனைத்துப் பாடல்களும் <ArrowRight className="w-4 h-4" />
       </button>
     </section>
