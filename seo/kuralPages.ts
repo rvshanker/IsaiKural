@@ -114,7 +114,10 @@ function pageFor(k: K, template: string, total: number) {
     .replace(/<meta property="og:[^>]*>\s*/g, '')
     .replace(/<meta name="twitter:card"[^>]*>\s*/, '');
   html = html.replace('<head>', `<head>\n    ${head}`);
-  if (IOS_APP_ID) html = html.replace('</head>', `  <meta name="apple-itunes-app" content="app-id=${IOS_APP_ID}, app-argument=${url}" />\n  </head>`);
+  if (IOS_APP_ID) {
+    html = html.replace(/\s*<meta name="apple-itunes-app"[^>]*>/, '');
+    html = html.replace('</head>', `  <meta name="apple-itunes-app" content="app-id=${IOS_APP_ID}, app-argument=${url}" />\n  </head>`);
+  }
   html = html.replace(
     '</head>',
     `  <style>.seo-kural{max-width:720px;margin:0 auto;padding:24px 18px;font-family:'Noto Sans Tamil',sans-serif;line-height:1.7;color:#24211D}.seo-kural h1{font-size:22px}.seo-couplet{font-size:20px;font-weight:600;color:#1D4234;margin:12px 0}.seo-kural h2{font-size:15px;margin:18px 0 4px;color:#1D4234}.seo-kural a{color:#1D5A43}.seo-tr,.seo-crumb{color:#6D766F;font-size:14px}</style>\n  </head>`,
