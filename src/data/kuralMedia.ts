@@ -59,6 +59,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   171: { youtubeUrl: 'https://youtube.com/shorts/-BlFw0Hu6r4', youtubeTitle: 'நடுவின்றி நன்பொருள் வெஃகின் குடிபொன்றிக் — இசையில் குறள் 171' },
   172: { youtubeUrl: 'https://youtube.com/shorts/Nken4oCNcZo', youtubeTitle: 'படுபயன் வெஃகிப் பழிப்படுவ செய்யார் — இசையில் குறள் 172' },
   181: { youtubeUrl: 'https://youtube.com/shorts/rlh3l7PtzcI', youtubeTitle: 'அறங்கூறான் அல்ல செயினும் ஒருவன் — இசையில் குறள் 181' },
+  182: { youtubeUrl: 'https://youtube.com/shorts/JepY-fegedU', youtubeTitle: 'அறனழீஇ அல்லவை செய்தலின் தீதே — இசையில் குறள் 182' },
   191: { youtubeUrl: 'https://youtube.com/shorts/YDvO7jJReDk', youtubeTitle: 'பல்லார் முனியப் பயனில சொல்லுவான் — இசையில் குறள் 191' },
   205: { youtubeUrl: 'https://youtube.com/shorts/czAGjxa0ItI', youtubeTitle: 'இலன்என்று தீயவை செய்யற்க செய்யின் — இசையில் குறள் 205' },
   215: { youtubeUrl: 'https://youtube.com/shorts/KaTr0reoN2U', youtubeTitle: 'ஊருணி நீர்நிறைந் தற்றே உலகவாம் — இசையில் குறள் 215' },
