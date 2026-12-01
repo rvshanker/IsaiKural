@@ -22,6 +22,7 @@ import {
   Network,
   Lightbulb,
   Puzzle,
+  Bell,
 } from 'lucide-react';
 import { SOCIAL_LINKS } from '../data/site';
 import { kuralAudio, KuralVoice } from '../utils/audioPlayer';
@@ -39,6 +40,7 @@ interface NavbarProps {
   onOpenMap?: () => void;
   onOpenFacts?: () => void;
   onOpenLearn?: () => void;
+  onOpenReminder?: () => void;
   onOpenFeedback?: () => void;
   onOpenAddMedia?: () => void;
   isDark: boolean;
@@ -71,6 +73,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onOpenMap,
   onOpenFacts,
   onOpenLearn,
+  onOpenReminder,
   onOpenFeedback,
   onOpenAddMedia,
   isDark,
@@ -190,6 +193,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {onOpenMap && (
                   <button onClick={go(onOpenMap)} className={menuItem}>
                     <Network className="w-4 h-4" /> குறள் வரைபடம்
+                  </button>
+                )}
+                {onOpenReminder && (
+                  <button onClick={go(onOpenReminder)} className={menuItem}>
+                    <Bell className="w-4 h-4" /> அறிவிப்பு · Daily reminder
                   </button>
                 )}
                 {onOpenLearn && (

@@ -73,7 +73,8 @@ type Route =
   | { page: 'learn'; set?: string }
   | { page: 'feedback' }
   | { page: 'admin' }
-  | { page: 'privacy' };
+  | { page: 'privacy' }
+  | { page: 'reminder' };
 
 const PAAL_KEYS: Paal[] = ['அறத்துப்பால்', 'பொருட்பால்', 'காமத்துப்பால்'];
 
@@ -103,6 +104,7 @@ function parseHash(): Route {
   if (head === 'feedback') return { page: 'feedback' };
   if (head === 'admin') return { page: 'admin' };
   if (head === 'privacy') return { page: 'privacy' };
+  if (head === 'reminder') return { page: 'reminder' };
   if (head === 'kurals') return { page: 'kurals', paal: PAAL_KEYS.includes(arg as Paal) ? (arg as Paal) : 'all' };
   return { page: 'home' };
 }
@@ -182,6 +184,7 @@ export default function App() {
     else if (route.page === 'feedback') t = `கருத்து தெரிவிக்க — ${site}`;
     else if (route.page === 'admin') t = `Admin — ${site}`;
     else if (route.page === 'privacy') t = `Privacy Policy — ${site}`;
+    else if (route.page === 'reminder') t = `தினம் ஒரு குறள் — ${site}`;
     document.title = t;
   }, [route]);
   const routeRef = useRef<Route>(route);
@@ -460,6 +463,7 @@ export default function App() {
         onOpenMap={() => go('#/map')}
         onOpenFacts={() => go('#/facts')}
         onOpenLearn={() => go('#/learn')}
+        onOpenReminder={isNativeApp ? () => go('#/reminder') : undefined}
         onOpenFeedback={() => go('#/feedback')}
         onOpenAddMedia={CAN_EDIT_MEDIA ? () => openMediaEditor(ALL_KURALS[0]) : undefined}
         isDark={isDark}
@@ -481,7 +485,6 @@ export default function App() {
           onShuffleDaily={handleShuffleDailyKural}
           onOpenDetail={(k) => setSelectedDetailKural(k)}
           go={go}
-          top={isNativeApp ? <ReminderCard isDark={true} /> : undefined}
         >
           <AthikaramCatalog
             onSelectAthikaram={handleSelectAthikaram}
@@ -507,11 +510,6 @@ export default function App() {
       </div>
 
       <main className="flex-1 w-full max-w-[1440px] mx-auto px-3 sm:px-8 lg:px-[38px] pt-5 pb-6 flex flex-col gap-4">
-        {isNativeApp && (
-          <div className="px-0 lg:px-[68px]">
-            <ReminderCard isDark={isDark} />
-          </div>
-        )}
         {/* SEARCH */}
         <div className="px-0 lg:px-[68px] pb-1 order-1">
           <HomeSearchBar
@@ -619,7 +617,7 @@ export default function App() {
         <Suspense fallback={<div className="flex-1 bg-[#0D110F]" />}>
           <KuralMap onExit={() => go('#/')} onOpenDetail={(k) => setSelectedDetailKural(k)} />
         </Suspense>
-      ) : route.page === 'feedback' || route.page === 'admin' || route.page === 'privacy' ? (
+      ) : route.page === 'feedback' || route.page === 'admin' || route.page === 'privacy' || route.page === 'reminder' ? (
       <main className="flex-1 w-full max-w-[760px] mx-auto px-4 sm:px-6 pt-4 pb-12">
         <button
           onClick={() => go('#/')}
@@ -630,7 +628,18 @@ export default function App() {
           <ChevronLeft className="w-5 h-5" /> முகப்பு
         </button>
         <Suspense fallback={<div className="h-64" />}>
-          {route.page === 'privacy' ? (
+          {route.page === 'reminder' ? (
+            <>
+              <h1 className={`mt-2 mb-4 font-tamil-sans text-[24px] sm:text-[30px] font-bold ${isDark ? 'text-[#EEE8DC]' : 'text-[#16392E]'}`}>அறிவிப்பு · Daily reminder</h1>
+              {isNativeApp ? (
+                <ReminderCard isDark={isDark} />
+              ) : (
+                <p className={`text-[15px] ${isDark ? 'text-[#C9C3B6]' : 'text-[#3E4A44]'}`}>
+                  தினம் ஒரு குறள் அறிவிப்பு iPhone செயலியில் கிடைக்கும் · The daily Kural reminder is available in the iPhone app.
+                </p>
+              )}
+            </>
+          ) : route.page === 'privacy' ? (
             <PrivacyPage isDark={isDark} />
           ) : route.page === 'feedback' ? (
             <>
