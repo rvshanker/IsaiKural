@@ -279,12 +279,19 @@ export default function App() {
 
   // Switching இயல் starts the list from the top again
   // The address bar shows the open Kural's own page (/kural/391), so copying the link shares that Kural
+  // (just /kural/391, without the page underneath); closing it brings back the page's own address
+  const hashBehindKural = useRef('');
   useEffect(() => {
     if (isNativeApp) return;
     const want = selectedDetailKural ? `/kural/${selectedDetailKural.number}` : null;
-    const path = window.location.pathname;
-    if (want && path !== want) window.history.replaceState(window.history.state, '', want + window.location.hash);
-    else if (!want && path.startsWith('/kural/')) window.history.replaceState(window.history.state, '', '/' + window.location.hash);
+    const { pathname, hash } = window.location;
+    if (want) {
+      if (!pathname.startsWith('/kural/') && hash) hashBehindKural.current = hash;
+      if (pathname !== want || hash) window.history.replaceState(window.history.state, '', want);
+    } else if (pathname.startsWith('/kural/')) {
+      window.history.replaceState(window.history.state, '', '/' + (hash || hashBehindKural.current));
+      hashBehindKural.current = '';
+    }
   }, [selectedDetailKural]);
 
   useEffect(() => {
