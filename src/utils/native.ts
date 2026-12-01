@@ -16,7 +16,7 @@ export function kuralNumberForDate(d: Date): number {
 }
 
 export function kuralShareText(k: Kural) {
-  return `குறள் ${k.number} · ${k.athikaramTamil}\n\n${k.line1}\n${k.line2}\n\nhttps://isaikural.com/#/kural/${k.number}`;
+  return `குறள் ${k.number} · ${k.athikaramTamil}\n\n${k.line1}\n${k.line2}\n\nhttps://isaikural.com/kural/${k.number}`;
 }
 
 /** Share a Kural: the iPhone share sheet in the app, the Web Share API or the clipboard on the website. */

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Youtube, ListMusic, Instagram, Facebook, MessageSquare } from 'lucide-react';
-import { SOCIAL_LINKS } from '../data/site';
+import { Youtube, ListMusic, Instagram, Facebook, MessageSquare, Smartphone } from 'lucide-react';
+import { SOCIAL_LINKS, IOS_APP_URL } from '../data/site';
 
 interface SiteFooterProps {
   isDark: boolean;
@@ -11,6 +11,7 @@ const links = [
   { href: SOCIAL_LINKS.playlist, label: 'Playlist', Icon: ListMusic, color: 'text-[#FF0000]', external: true },
   { href: SOCIAL_LINKS.instagram, label: 'Instagram', Icon: Instagram, color: 'text-[#E1306C]', external: true },
   { href: SOCIAL_LINKS.facebook, label: 'Facebook', Icon: Facebook, color: 'text-[#1877F2]', external: true },
+  ...(IOS_APP_URL ? [{ href: IOS_APP_URL, label: 'iPhone App', Icon: Smartphone, color: '', external: true }] : []),
   { href: '#/feedback', label: 'கருத்து தெரிவிக்க', Icon: MessageSquare, color: '', external: false },
 ];
 

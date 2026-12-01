@@ -18,3 +18,11 @@ export const MESSAGE_LINKS = {
 
 /** Public contact address (forwarded to the owner's inbox by Cloudflare Email Routing). */
 export const CONTACT_EMAIL = 'contact@isaikural.com';
+
+/**
+ * iPhone app on the App Store. Fill in the numeric app id (from the App Store link
+ * https://apps.apple.com/app/id<NUMBER>) and the site shows an "App Store" link and the
+ * iPhone smart banner on every page. Leave it empty to hide them.
+ */
+export const IOS_APP_ID = '';
+export const IOS_APP_URL = IOS_APP_ID ? `https://apps.apple.com/app/id${IOS_APP_ID}` : '';
