@@ -84,13 +84,13 @@ export const HeroKuralOfTheDay: React.FC<HeroKuralOfTheDayProps> = ({
         src={HERO_IMAGE}
         alt=""
         aria-hidden="true"
-        className="md:hidden absolute inset-x-0 top-0 h-[190px] w-full object-cover select-none"
-        style={{ objectPosition: '6% 22%' }}
+        className="md:hidden absolute left-0 top-0 h-[300px] w-auto max-w-none select-none"
+        style={{ transform: 'translateX(-4%)' }}
         draggable={false}
       />
       <div
         aria-hidden="true"
-        className={`md:hidden absolute inset-x-0 top-[110px] h-[80px] bg-gradient-to-b from-transparent ${isDark ? 'to-[#101311]' : 'to-[#F7F6F2]'}`}
+        className={`md:hidden absolute inset-x-0 top-[150px] h-[150px] bg-gradient-to-b from-transparent ${isDark ? 'via-[#101311]/70 to-[#101311]' : 'via-[#F7F6F2]/70 to-[#F7F6F2]'}`}
       />
 
       <div className="relative w-full px-3 sm:px-8 pt-[118px] pb-1 md:pt-6 md:pb-6 md:min-h-[max(330px,23vw)] flex justify-center md:pl-[42%] md:pr-6 lg:pr-10 xl:pr-16">
