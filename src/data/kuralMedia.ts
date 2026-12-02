@@ -62,6 +62,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   182: { youtubeUrl: 'https://youtube.com/shorts/JepY-fegedU', youtubeTitle: 'அறனழீஇ அல்லவை செய்தலின் தீதே — இசையில் குறள் 182' },
   191: { youtubeUrl: 'https://youtube.com/shorts/YDvO7jJReDk', youtubeTitle: 'பல்லார் முனியப் பயனில சொல்லுவான் — இசையில் குறள் 191' },
   192: { youtubeUrl: 'https://youtube.com/shorts/sz7nCZp5iu4', youtubeTitle: 'பயனில பல்லார்முன் சொல்லல் நயனில — இசையில் குறள் 192' },
+  201: { youtubeUrl: 'https://youtube.com/shorts/7mtuv5cOHb4', youtubeTitle: 'தீவினையார் அஞ்சார் விழுமியார் அஞ்சுவர் — இசையில் குறள் 201' },
   205: { youtubeUrl: 'https://youtube.com/shorts/czAGjxa0ItI', youtubeTitle: 'இலன்என்று தீயவை செய்யற்க செய்யின் — இசையில் குறள் 205' },
   215: { youtubeUrl: 'https://youtube.com/shorts/KaTr0reoN2U', youtubeTitle: 'ஊருணி நீர்நிறைந் தற்றே உலகவாம் — இசையில் குறள் 215' },
   221: { youtubeUrl: 'https://youtube.com/shorts/WtTh2QFUhzs', youtubeTitle: 'வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து' },
