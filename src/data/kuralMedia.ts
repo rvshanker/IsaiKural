@@ -69,6 +69,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   221: { youtubeUrl: 'https://youtube.com/shorts/WtTh2QFUhzs', youtubeTitle: 'வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து' },
   222: { youtubeUrl: 'https://youtube.com/shorts/kpetyjL55eY', youtubeTitle: 'நல்லாறு எனினும் கொளல்தீது மேலுலகம் இல்லெனினும் ஈதலே நன்று' },
   231: { youtubeUrl: 'https://youtube.com/shorts/QDJMzi5qP54', youtubeTitle: 'ஈதல் இசைபட வாழ்தல் அதுவல்லது — இசையில் குறள் 231' },
+  232: { youtubeUrl: 'https://youtube.com/shorts/Kh8zsTMDs70', youtubeTitle: 'உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று — இசையில் குறள் 232' },
   241: { youtubeUrl: 'https://youtube.com/shorts/UGG769HJcLA', youtubeTitle: 'அருட்செல்வம் செல்வத்துள் செல்வம் பொருட்செல்வம் — இசையில் குறள் 241' },
   250: { youtubeUrl: 'https://youtube.com/shorts/az7LweZVpiU', youtubeTitle: 'வலியார்முன் தன்னை நினைக்கதான் தன்னின் — இசையில் குறள் 250' },
   251: { youtubeUrl: 'https://youtube.com/shorts/rlVQFQHpxAU', youtubeTitle: 'தன்னூன் பெருக்கற்குத் தான்பிறிது ஊனுண்பான் — இசையில் குறள் 251' },
