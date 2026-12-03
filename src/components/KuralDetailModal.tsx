@@ -101,7 +101,7 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
       onClick={(e) => e.target === e.currentTarget && onClose()}
     >
       <div
-        role="dialog" className={`relative w-full max-w-3xl h-[94dvh] sm:h-auto sm:max-h-[90vh] flex flex-col rounded-t-2xl sm:rounded-2xl shadow-2xl border overflow-hidden ${
+        role="dialog" className={`relative w-full max-w-3xl lg:max-w-6xl h-[94dvh] sm:h-auto sm:max-h-[90vh] flex flex-col rounded-t-2xl sm:rounded-2xl shadow-2xl border overflow-hidden ${
           isDark ? 'bg-[#181512] border-[#312A21] text-stone-100' : 'bg-white border-[#E8E2D5] text-stone-900'
         }`}
       >
@@ -163,26 +163,28 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
         </div>
 
         {/* Modal Scrollable Body */}
-        <div ref={bodyRef} className="flex-1 overflow-y-auto px-4 py-4 sm:p-6 space-y-5 sm:space-y-6">
+        <div ref={bodyRef} className="flex-1 overflow-y-auto px-3 py-3 sm:p-6 space-y-4 sm:space-y-6 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-7 lg:items-start">
+          {/* Left column on desktop: couplet + word meanings */}
+          <div className="space-y-4 sm:space-y-6">
           {/* Main Couplet */}
-          <div className="space-y-2 px-4 py-4 sm:p-6 rounded-2xl bg-[#FBF5E6] dark:bg-[#1E2A24] border border-[#E9D9AE] dark:border-[#3C5246] border-l-4 border-l-[#C9962F]">
+          <div className="space-y-1.5 sm:space-y-2 px-3.5 py-3 sm:p-6 rounded-2xl bg-[#FBF5E6] dark:bg-[#1E2A24] border border-[#E9D9AE] dark:border-[#3C5246] border-l-4 border-l-[#C9962F]">
             <KuralCouplet
               line1={kural.line1}
               line2={kural.line2}
               maxPx={30}
-              minPx={21}
+              minPx={15}
               className="font-tamil-serif font-bold leading-[1.55] text-[#16392E] dark:text-[#F4EEDF]"
             />
 
             {kural.transliteration && (
-              <p className="text-xs sm:text-sm italic text-stone-500 dark:text-stone-400 pt-2">
+              <p className="text-[11px] sm:text-sm leading-snug italic text-stone-500 dark:text-stone-400 pt-1 sm:pt-2">
                 {kural.transliteration}
               </p>
             )}
 
             {/* Media & Audio Action Bar (only when there is something to show) */}
             {(AUDIO_ENABLED || hasVideo || hasImage || onEditMedia) && (
-            <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-[#E9D9AE]/80 dark:border-[#3C5246]">
+            <div className="flex flex-wrap items-center gap-2 pt-2 sm:pt-3 border-t border-[#E9D9AE]/80 dark:border-[#3C5246]">
               {AUDIO_ENABLED && <>
               {/* Listen Audio */}
               <button
@@ -279,10 +281,10 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
           {/* சொற்பொருள் · word meanings (loaded per chapter group, shown when available) */}
           {wordMeanings && wordMeanings.length > 0 && (
             <div>
-              <h3 className="mb-2 font-tamil-sans text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">சொற்பொருள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Word meanings</span></h3>
+              <h3 className="mb-1.5 sm:mb-2 font-tamil-sans text-[16px] sm:text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">சொற்பொருள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Word meanings</span></h3>
               <ul className="rounded-2xl border border-stone-200 dark:border-stone-700 bg-white/70 dark:bg-stone-900/40 divide-y divide-stone-100 dark:divide-stone-800">
                 {wordMeanings.map(([word, meaning], i) => (
-                  <li key={i} className="px-4 py-2.5 font-tamil-sans text-[15px] leading-relaxed text-[#2E3B35] dark:text-stone-200">
+                  <li key={i} className="px-3 py-1.5 sm:px-4 sm:py-2 font-tamil-sans text-[14px] sm:text-[15px] leading-snug sm:leading-relaxed text-[#2E3B35] dark:text-stone-200">
                     <span className="font-semibold text-[#1D5A43] dark:text-[#E3B866]">{word}</span>
                     <span className="text-stone-400 dark:text-stone-500"> — </span>
                     <span>{meaning}</span>
@@ -291,10 +293,11 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
               </ul>
             </div>
           )}
+          </div>
 
           {/* Commentator Switcher Tabs: one scrolling row of short names */}
           <div>
-            <h3 className="mb-2 font-tamil-sans text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">உரைகள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Commentaries</span></h3>
+            <h3 className="mb-1.5 sm:mb-2 font-tamil-sans text-[16px] sm:text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">உரைகள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Commentaries</span></h3>
             <div className="-mx-4 px-4 sm:mx-0 sm:px-0 flex gap-1.5 overflow-x-auto [scrollbar-width:none] pb-1">
               {(
                 [
