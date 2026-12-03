@@ -15,6 +15,12 @@ import allKurals from '../src/data/allKurals.json';
 import { KURAL_MEDIA } from '../src/data/kuralMedia';
 import { IOS_APP_ID, IOS_APP_URL } from '../src/data/site';
 
+const WORDS: Record<string, [string, string][]> = {};
+for (let g = 1; g <= 14; g++) {
+  const f = path.resolve(__dirname, `../src/data/words/${g}.json`);
+  if (fs.existsSync(f)) Object.assign(WORDS, JSON.parse(fs.readFileSync(f, 'utf8')));
+}
+
 const SITE = 'https://isaikural.com';
 
 const esc = (s: string) =>
@@ -87,6 +93,7 @@ function pageFor(k: K, template: string, total: number) {
     ['English (G.U. Pope)', c.english],
     ['Explanation', c.englishExplanation],
   ];
+  const words: [string, string][] | undefined = WORDS[String(n)];
   const prev = n > 1 ? `<a href="/kural/${n - 1}">← குறள் ${n - 1}</a>` : '';
   const next = n < total ? `<a href="/kural/${n + 1}">குறள் ${n + 1} →</a>` : '';
   const chapterStart = (Number(k.athikaramNumber) - 1) * 10 + 1;
@@ -101,6 +108,7 @@ function pageFor(k: K, template: string, total: number) {
         ${k.transliteration ? `<p class="seo-tr">${esc(k.transliteration)}</p>` : ''}
         <p>அதிகாரம் ${k.athikaramNumber}: ${esc(k.athikaramTamil)} (${esc(k.athikaramEnglish)}) · ${esc(k.iyalTamil)} · ${esc(k.paal)}</p>
         ${vid ? `<p class="seo-video">🎵 இந்தக் குறளின் பாடல்: <a href="${esc(media!.youtubeUrl!)}">${esc(media?.youtubeTitle || `இசையில் குறள் ${n}`)}</a></p>` : ''}
+        ${words ? `<section><h2>சொற்பொருள்</h2><ul>${words.map(([w, m]) => `<li><strong>${esc(w)}</strong> — ${esc(m)}</li>`).join('')}</ul></section>` : ''}
         ${rows.filter(([, t]) => t).map(([h, t]) => `<section><h2>${esc(h)}</h2><p>${esc(t)}</p></section>`).join('\n        ')}
         <nav class="seo-nav">${prev} ${next}</nav>
         <p class="seo-chapter">இந்த அதிகாரத்தின் குறள்கள்: ${chapterLinks}</p>
