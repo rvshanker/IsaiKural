@@ -163,7 +163,7 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
         </div>
 
         {/* Modal Scrollable Body */}
-        <div ref={bodyRef} className="flex-1 overflow-y-auto px-3 py-3 sm:p-6 space-y-4 sm:space-y-6 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-7 lg:items-start">
+        <div ref={bodyRef} className="flex-1 overflow-y-auto overflow-x-hidden overscroll-x-none px-3 py-3 sm:p-6 space-y-4 sm:space-y-6 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-7 lg:items-start">
           {/* Left column on desktop: couplet + word meanings */}
           <div className="space-y-4 sm:space-y-6">
           {/* Main Couplet */}
@@ -298,7 +298,7 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
           {/* Commentator Switcher Tabs: one scrolling row of short names */}
           <div>
             <h3 className="mb-1.5 sm:mb-2 font-tamil-sans text-[16px] sm:text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">உரைகள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Commentaries</span></h3>
-            <div className="-mx-4 px-4 sm:mx-0 sm:px-0 flex gap-1.5 overflow-x-auto [scrollbar-width:none] pb-1">
+            <div className="-mx-3 px-3 sm:mx-0 sm:px-0 flex gap-1.5 overflow-x-auto [scrollbar-width:none] pb-1">
               {(
                 [
                   ['all', 'அனைத்தும்'],
