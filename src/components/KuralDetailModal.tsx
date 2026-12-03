@@ -7,6 +7,7 @@ import { KuralCouplet } from './KuralCouplet';
 import { kuralAudio } from '../utils/audioPlayer';
 import { AUDIO_ENABLED } from '../config';
 import { shareKural } from '../utils/native';
+import { loadWordMeanings } from '../data/wordMeanings';
 
 interface KuralDetailModalProps {
   kural: Kural | null;
@@ -39,6 +40,14 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
   isDark,
 }) => {
   const { data: mapData } = useMapData(!!kural && !!onOpenKural);
+  const [wordMeanings, setWordMeanings] = useState<[string, string][] | null>(null);
+  useEffect(() => {
+    setWordMeanings(null);
+    if (!kural) return;
+    let live = true;
+    loadWordMeanings(kural.number).then((w) => { if (live) setWordMeanings(w); });
+    return () => { live = false; };
+  }, [kural?.number]);
   const [selectedCommentator, setSelectedCommentator] = useState<
     'muVa' | 'karunanidhi' | 'solomon' | 'parimelazhagar' | 'english' | 'all'
   >('all');
@@ -266,6 +275,22 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
             </div>
             )}
           </div>
+
+          {/* சொற்பொருள் · word meanings (loaded per chapter group, shown when available) */}
+          {wordMeanings && wordMeanings.length > 0 && (
+            <div>
+              <h3 className="mb-2 font-tamil-sans text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">சொற்பொருள் <span className="text-[13px] font-semibold text-stone-500 dark:text-stone-400">· Word meanings</span></h3>
+              <ul className="rounded-2xl border border-stone-200 dark:border-stone-700 bg-white/70 dark:bg-stone-900/40 divide-y divide-stone-100 dark:divide-stone-800">
+                {wordMeanings.map(([word, meaning], i) => (
+                  <li key={i} className="px-4 py-2.5 font-tamil-sans text-[15px] leading-relaxed text-[#2E3B35] dark:text-stone-200">
+                    <span className="font-semibold text-[#1D5A43] dark:text-[#E3B866]">{word}</span>
+                    <span className="text-stone-400 dark:text-stone-500"> — </span>
+                    <span>{meaning}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {/* Commentator Switcher Tabs: one scrolling row of short names */}
           <div>
