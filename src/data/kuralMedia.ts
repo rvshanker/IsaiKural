@@ -83,6 +83,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   291: { youtubeUrl: 'https://youtu.be/5275Dloagx8', youtubeTitle: 'வாய்மை எனப்படுவது யாதெனின் யாதொன்றும் தீமை இலாத சொலல்' },
   292: { youtubeUrl: 'https://youtube.com/shorts/NbuluI5rNsU', youtubeTitle: 'பொய்மையும் வாய்மை யிடத்த புரைதீர்ந்த — இசையில் குறள் 292' },
   301: { youtubeUrl: 'https://youtube.com/shorts/dYerbMqyrnU', youtubeTitle: 'செல்லிடத்துக் காப்பான் சினங்காப்பான் அல்லிடத்துக் — இசையில் குறள் 301' },
+  302: { youtubeUrl: 'https://youtube.com/shorts/XpSze7jcS_c', youtubeTitle: 'செல்லா இடத்துச் சினந்தீது செல்லிடத்தும் — இசையில் குறள் 302' },
   311: { youtubeUrl: 'https://youtube.com/shorts/7w5JVc8Wn98', youtubeTitle: 'சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா — இசையில் குறள் 311' },
   324: { youtubeUrl: 'https://youtube.com/shorts/wFQt3RM6_b8', youtubeTitle: 'நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும் கொல்லாமை சூழும் நெறி.' },
   333: { youtubeUrl: 'https://youtube.com/shorts/e67CB9D2_YY', youtubeTitle: 'அற்கா இயல்பிற்றுச் செல்வம் அதுபெற்றால் — இசையில் குறள் 333' },
