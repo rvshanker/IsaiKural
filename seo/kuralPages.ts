@@ -50,9 +50,12 @@ function pageFor(k: K, template: string, total: number) {
   const vid = youtubeId(media?.youtubeUrl);
   const kural = `${k.line1} ${k.line2}`.replace(/\.$/, '');
   const url = `${SITE}/kural/${n}`;
-  const title = `குறள் ${n}: ${k.line1} | ${k.athikaramTamil} — பொருள், விளக்கம் | இசையில் திருக்குறள்`;
+  // People search in English letters ("yagavarayinum naa kaakka kural", "thirukkural 481 meaning"), so the
+  // title leads with "Thirukkural N" and the transliteration, then the Tamil.
+  const tr = String((k as any).transliteration || '').split(/\s+/).slice(0, 4).join(' ');
+  const title = `Thirukkural ${n}: ${tr} | குறள் ${n}: ${k.line1} — பொருள் | இசையில் திருக்குறள்`;
   const desc = cut(
-    `திருக்குறள் ${n} (${k.athikaramTamil}): ${kural}. பொருள்: ${c.muVa || ''} Thirukkural ${n} meaning: ${c.english || ''}`,
+    `Thirukkural ${n} (${k.athikaramEnglish}) meaning in Tamil and English, with song: ${(k as any).transliteration || ''}. ${c.english || ''} திருக்குறள் ${n} (${k.athikaramTamil}): ${kural}. பொருள்: ${c.muVa || ''}`,
     300,
   );
   const image = vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : `${SITE}/hero-valluvar.jpg`;
@@ -103,7 +106,7 @@ function pageFor(k: K, template: string, total: number) {
   const body = `
       <main class="seo-kural" lang="ta">
         <p class="seo-crumb"><a href="/">இசையில் திருக்குறள்</a> › ${esc(k.paal)} › அதிகாரம் ${k.athikaramNumber}: ${esc(k.athikaramTamil)}</p>
-        <h1>திருக்குறள் ${n}</h1>
+        <h1>திருக்குறள் ${n} · Thirukkural ${n} (Tirukkural)</h1>
         <blockquote class="seo-couplet">${esc(k.line1)}<br />${esc(k.line2)}</blockquote>
         ${k.transliteration ? `<p class="seo-tr">${esc(k.transliteration)}</p>` : ''}
         <p>அதிகாரம் ${k.athikaramNumber}: ${esc(k.athikaramTamil)} (${esc(k.athikaramEnglish)}) · ${esc(k.iyalTamil)} · ${esc(k.paal)}</p>

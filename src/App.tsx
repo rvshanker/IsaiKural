@@ -167,7 +167,9 @@ export default function App() {
   // A clear browser-tab / bookmark / share title for each page
   useEffect(() => {
     const site = 'இசையில் திருக்குறள்';
-    let t = `திருக்குறள் — ${site}`;
+    // A /kural/N page arrives with its own title (built for search engines); keep it while that Kural is open.
+    if (route.page === 'home' && /^\/kural\/\d+/.test(window.location.pathname)) return;
+    let t = `Thirukkural (Tirukkural) with Meaning & Songs — ${site} | Isaikural`;
     if (route.page === 'chapter') {
       const a = ATHIKARAMS[route.n - 1];
       if (a) t = `${a.number}. ${a.name} — ${site}`;
