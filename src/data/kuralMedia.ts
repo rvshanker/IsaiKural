@@ -88,6 +88,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   312: { youtubeUrl: 'https://youtube.com/shorts/wx_PPXYXjJ4', youtubeTitle: 'கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா — இசையில் குறள் 312' },
   321: { youtubeUrl: 'https://youtube.com/shorts/JVTZXEyfxUk', youtubeTitle: 'அறவினை யாதெனின் கொல்லாமை கோறல் — இசையில் குறள் 321' },
   324: { youtubeUrl: 'https://youtube.com/shorts/wFQt3RM6_b8', youtubeTitle: 'நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும் கொல்லாமை சூழும் நெறி.' },
+  331: { youtubeUrl: 'https://youtube.com/shorts/nKX1LG_L28Q', youtubeTitle: 'நில்லாத வற்றை நிலையின என்றுணரும் — இசையில் குறள் 331' },
   333: { youtubeUrl: 'https://youtube.com/shorts/e67CB9D2_YY', youtubeTitle: 'அற்கா இயல்பிற்றுச் செல்வம் அதுபெற்றால் — இசையில் குறள் 333' },
   341: { youtubeUrl: 'https://youtube.com/shorts/Sq2C8HVo2nk', youtubeTitle: 'யாதனின் யாதனின் நீங்கியான் நோதல் — இசையில் குறள் 341' },
   350: { youtubeUrl: 'https://youtube.com/shorts/2kkFK7DWfHU', youtubeTitle: 'பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப் — இசையில் குறள் 350' },
