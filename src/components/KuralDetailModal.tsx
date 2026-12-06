@@ -388,7 +388,7 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
 
             {/* இதைப் போன்ற குறள்கள் — Kurals closest in meaning */}
             {mapData && onOpenKural && (
-              <div className="mt-6">
+              <div className="mt-6" data-nosnippet>
                 <h3 className="mb-2 font-tamil-sans text-[17px] font-bold text-[#16392E] dark:text-[#F3D58E]">இதைப் போன்ற குறள்கள்</h3>
                 <div className="space-y-1.5">
                   {mapData.k[kural.number - 1].slice(0, 6).map((n) => {

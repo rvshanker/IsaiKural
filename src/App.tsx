@@ -147,6 +147,13 @@ export default function App() {
     const n = m ? parseInt(m[1], 10) : 0;
     return n >= 1 && n <= 1330 ? getKuralByNumber(n) : null;
   });
+  // Arriving straight on a Kural page (/kural/481): show only that Kural, not the home page behind it.
+  // Otherwise Google reads the home page's other Kurals (daily Kural, song lists) as part of every
+  // /kural/N page and can send a search for one Kural to a different Kural's page.
+  const [kuralPageOnly, setKuralPageOnly] = useState<boolean>(() => !isNativeApp && selectedDetailKural !== null);
+  useEffect(() => {
+    if (!selectedDetailKural) setKuralPageOnly(false);
+  }, [selectedDetailKural]);
   const [videoModalKural, setVideoModalKural] = useState<Kural | null>(null);
   const [imageModalKural, setImageModalKural] = useState<Kural | null>(null);
   const [editingKural, setEditingKural] = useState<Kural | null>(null);
@@ -475,7 +482,7 @@ export default function App() {
         language={language}
       />}
 
-      {route.page === 'home' && GOLDEN_HOME ? (
+      {route.page === 'home' && GOLDEN_HOME && !kuralPageOnly ? (
         <GoldenHome
           dailyKural={currentDailyKural}
           firstKural={allAvailableKurals[0]}
@@ -496,7 +503,7 @@ export default function App() {
             onToggle={() => setCatalogOpen(v => !v)}
           />
         </GoldenHome>
-      ) : route.page === 'home' ? (
+      ) : route.page === 'home' && kuralPageOnly ? null : route.page === 'home' ? (
       <>
       {/* HERO: photograph with the Random Kural of the Day card */}
       <div id="home">
