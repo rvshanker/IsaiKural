@@ -97,6 +97,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   361: { youtubeUrl: 'https://youtube.com/shorts/2GUI4zdcaDI', youtubeTitle: 'ஆசை இல்லாமல் வாழவே ஆசை — இசையில் குறள் 361' },
   362: { youtubeUrl: 'https://youtube.com/shorts/gIMOkId845U', youtubeTitle: 'வேண்டுங்கால் வேண்டும் பிறவாமை மற்றது வேண்டாமை வேண்ட வரும்' },
   371: { youtubeUrl: 'https://youtu.be/D9lAeaSEwSc', youtubeTitle: 'ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள் போகூழால் தோன்றும் மடி' },
+  372: { youtubeUrl: 'https://youtu.be/6nJccy5E3Pw', youtubeTitle: 'பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் — இசையில் குறள் 372' },
   380: { youtubeUrl: 'https://youtube.com/shorts/AiOzSjI0rxs', youtubeTitle: 'ஊழிற் பெருவலி யாவுள மற்றொன்று — இசையில் குறள் 380' },
   381: { youtubeUrl: 'https://youtube.com/shorts/cBABiLCt_sQ', youtubeTitle: 'படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் — இசையில் குறள் 381' },
 
