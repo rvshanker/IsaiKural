@@ -100,6 +100,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   372: { youtubeUrl: 'https://youtu.be/6nJccy5E3Pw', youtubeTitle: 'பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் — இசையில் குறள் 372' },
   380: { youtubeUrl: 'https://youtube.com/shorts/AiOzSjI0rxs', youtubeTitle: 'ஊழிற் பெருவலி யாவுள மற்றொன்று — இசையில் குறள் 380' },
   381: { youtubeUrl: 'https://youtube.com/shorts/cBABiLCt_sQ', youtubeTitle: 'படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் — இசையில் குறள் 381' },
+  382: { youtubeUrl: 'https://youtube.com/shorts/oW3wPfxUbrk', youtubeTitle: 'அஞ்சாமை ஈகை அறிவூக்கம் இந்நான்கும் — இசையில் குறள் 382' },
 
   // ── பொருட்பால் (61 பாடல்கள்) ──
   393: { youtubeUrl: 'https://youtu.be/bxKjz9Og7Nk', youtubeTitle: 'கண்ணுடையர் என்பவர் கற்றோர் முகத்திரண்டு புண்ணுடையர் கல்லா தவர்' },
