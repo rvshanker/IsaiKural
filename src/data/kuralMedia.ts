@@ -100,10 +100,11 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   371: { youtubeUrl: 'https://youtu.be/D9lAeaSEwSc', youtubeTitle: 'ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள் போகூழால் தோன்றும் மடி' },
   372: { youtubeUrl: 'https://youtu.be/6nJccy5E3Pw', youtubeTitle: 'பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் — இசையில் குறள் 372' },
   380: { youtubeUrl: 'https://youtube.com/shorts/AiOzSjI0rxs', youtubeTitle: 'ஊழிற் பெருவலி யாவுள மற்றொன்று — இசையில் குறள் 380' },
-  381: { youtubeUrl: 'https://youtube.com/shorts/cBABiLCt_sQ', youtubeTitle: 'படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் — இசையில் குறள் 381' },
-  382: { youtubeUrl: 'https://youtube.com/shorts/oW3wPfxUbrk', youtubeTitle: 'அஞ்சாமை ஈகை அறிவூக்கம் இந்நான்கும் — இசையில் குறள் 382' },
 
   // ── பொருட்பால் (61 பாடல்கள்) ──
+  381: { youtubeUrl: 'https://youtube.com/shorts/cBABiLCt_sQ', youtubeTitle: 'படைகுடி கூழ்அமைச்சு நட்பரண் ஆறும் — இசையில் குறள் 381' },
+  382: { youtubeUrl: 'https://youtube.com/shorts/oW3wPfxUbrk', youtubeTitle: 'அஞ்சாமை ஈகை அறிவூக்கம் இந்நான்கும் — இசையில் குறள் 382' },
+  391: { youtubeUrl: 'https://youtu.be/GaxRvs-Vm_8', youtubeTitle: 'கற்க கசடறக் கற்பவை கற்றபின் — இசையில் குறள் 391' },
   393: { youtubeUrl: 'https://youtu.be/bxKjz9Og7Nk', youtubeTitle: 'கண்ணுடையர் என்பவர் கற்றோர் முகத்திரண்டு புண்ணுடையர் கல்லா தவர்' },
   402: { youtubeUrl: 'https://youtube.com/shorts/89cUYGyJeFY', youtubeTitle: 'கல்லாதான் சொற்கா முறுதல் முலையிரண்டும் — இசையில் குறள் 402' },
   416: { youtubeUrl: 'https://youtube.com/shorts/X0RT5IOdDso', youtubeTitle: 'எனைத்தானும் நல்லவை கேட்க அனைத்தானும் — இசையில் குறள் 416' },
