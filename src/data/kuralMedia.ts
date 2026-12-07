@@ -74,6 +74,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   242: { youtubeUrl: 'https://youtube.com/shorts/XOciOv7qwfg', youtubeTitle: 'நல்லாற்றால் நாடி அருளாள்க பல்லாற்றால் — இசையில் குறள் 242' },
   250: { youtubeUrl: 'https://youtube.com/shorts/az7LweZVpiU', youtubeTitle: 'வலியார்முன் தன்னை நினைக்கதான் தன்னின் — இசையில் குறள் 250' },
   251: { youtubeUrl: 'https://youtube.com/shorts/rlVQFQHpxAU', youtubeTitle: 'தன்னூன் பெருக்கற்குத் தான்பிறிது ஊனுண்பான் — இசையில் குறள் 251' },
+  261: { youtubeUrl: 'https://youtube.com/shorts/vo_zxuR704I', youtubeTitle: 'உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை — இசையில் குறள் 261' },
   265: { youtubeUrl: 'https://youtube.com/shorts/9dP378E-NM8', youtubeTitle: 'வேண்டிய வேண்டியாங் கெய்தலால் செய்தவம் — இசையில் குறள் 265' },
   271: { youtubeUrl: 'https://youtube.com/shorts/dY3oXJGJniM', youtubeTitle: 'வஞ்ச மனத்தான் படிற்றொழுக்கம் பூதங்கள் — இசையில் குறள் 271' },
   279: { youtubeUrl: 'https://youtube.com/shorts/FJey-HfkHsA', youtubeTitle: 'கணைகொடிது யாழ்கோடு செவ்விதுஆங் கன்ன — இசையில் குறள் 279' },
