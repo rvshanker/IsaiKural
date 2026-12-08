@@ -114,6 +114,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   431: { youtubeUrl: 'https://youtube.com/shorts/aehMDXmZm_8', youtubeTitle: 'செருக்குஞ் சினமும் சிறுமையும் இல்லார் — இசையில் குறள் 431' },
   434: { youtubeUrl: 'https://youtube.com/shorts/OX1n3HE3RvA', youtubeTitle: 'குற்றமே காக்க பொருளாகக் குற்றமே அற்றந் த்ரூஉம் பகை' },
   441: { youtubeUrl: 'https://youtube.com/shorts/6OnJuRuf8rQ', youtubeTitle: 'அறனறிந்து மூத்த அறிவுடையார் கேண்மை — இசையில் குறள் 441' },
+  442: { youtubeUrl: 'https://youtube.com/shorts/eGJJPkbC9Dg', youtubeTitle: 'உற்றநோய் நீக்கி உறாஅமை முற்காக்கும் — இசையில் குறள் 442' },
   451: { youtubeUrl: 'https://youtube.com/shorts/yxikY8bwoIc', youtubeTitle: 'சிற்றினம் அஞ்சும் பெருமை சிறுமைதான் — இசையில் குறள் 451' },
   461: { youtubeUrl: 'https://youtube.com/shorts/7HPD3BPUR6I', youtubeTitle: 'அழிவதூஉம் ஆவதூஉம் ஆகி வழிபயக்கும் — இசையில் குறள் 461' },
   471: { youtubeUrl: 'https://youtube.com/shorts/oOHlvo07xRs', youtubeTitle: 'வினைவலியும் தன்வலியும் மாற்றான் வலியும் துணைவலியும் தூக்கிச் செயல்' },
