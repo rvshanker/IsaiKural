@@ -106,6 +106,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   382: { youtubeUrl: 'https://youtube.com/shorts/oW3wPfxUbrk', youtubeTitle: 'அஞ்சாமை ஈகை அறிவூக்கம் இந்நான்கும் — இசையில் குறள் 382' },
   391: { youtubeUrl: 'https://youtu.be/GaxRvs-Vm_8', youtubeTitle: 'கற்க கசடறக் கற்பவை கற்றபின் — இசையில் குறள் 391' },
   393: { youtubeUrl: 'https://youtu.be/bxKjz9Og7Nk', youtubeTitle: 'கண்ணுடையர் என்பவர் கற்றோர் முகத்திரண்டு புண்ணுடையர் கல்லா தவர்' },
+  401: { youtubeUrl: 'https://youtube.com/shorts/2Recn2JKACo', youtubeTitle: 'அரங்கின்றி வட்டாடி யற்றே நிரம்பிய — இசையில் குறள் 401' },
   402: { youtubeUrl: 'https://youtube.com/shorts/89cUYGyJeFY', youtubeTitle: 'கல்லாதான் சொற்கா முறுதல் முலையிரண்டும் — இசையில் குறள் 402' },
   416: { youtubeUrl: 'https://youtube.com/shorts/X0RT5IOdDso', youtubeTitle: 'எனைத்தானும் நல்லவை கேட்க அனைத்தானும் — இசையில் குறள் 416' },
   421: { youtubeUrl: 'https://youtube.com/shorts/rAocZYKryac', youtubeTitle: 'அறிவற்றங் காக்குங் கருவி செறுவார்க்கும் — இசையில் குறள் 421' },
