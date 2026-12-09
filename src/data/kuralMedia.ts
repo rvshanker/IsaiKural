@@ -77,6 +77,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   261: { youtubeUrl: 'https://youtube.com/shorts/vo_zxuR704I', youtubeTitle: 'உற்றநோய் நோன்றல் உயிர்க்குறுகண் செய்யாமை — இசையில் குறள் 261' },
   265: { youtubeUrl: 'https://youtube.com/shorts/9dP378E-NM8', youtubeTitle: 'வேண்டிய வேண்டியாங் கெய்தலால் செய்தவம் — இசையில் குறள் 265' },
   271: { youtubeUrl: 'https://youtube.com/shorts/dY3oXJGJniM', youtubeTitle: 'வஞ்ச மனத்தான் படிற்றொழுக்கம் பூதங்கள் — இசையில் குறள் 271' },
+  273: { youtubeUrl: 'https://youtube.com/shorts/5eNDdUaXbMw', youtubeTitle: 'வலியில் நிலைமையான் வல்லுருவம் பெற்றம் — இசையில் குறள் 273' },
   279: { youtubeUrl: 'https://youtube.com/shorts/FJey-HfkHsA', youtubeTitle: 'கணைகொடிது யாழ்கோடு செவ்விதுஆங் கன்ன — இசையில் குறள் 279' },
   280: { youtubeUrl: 'https://youtube.com/shorts/pJVfAbwpPNM', youtubeTitle: 'மழித்தலும் நீட்டலும் வேண்டா உலகம் — இசையில் குறள் 280' },
   281: { youtubeUrl: 'https://youtube.com/shorts/yxqG4nPggf4', youtubeTitle: 'எள்ளாமை வேண்டுவான் என்பான் எனைத்தொன்றும் — இசையில் குறள் 281' },
