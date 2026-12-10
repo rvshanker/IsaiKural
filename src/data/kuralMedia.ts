@@ -127,6 +127,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   482: { youtubeUrl: 'https://youtube.com/shorts/JW8A1xhZPcE', youtubeTitle: 'பருவத்தோடு ஒட்ட ஒழுகல் திருவினைத் — இசையில் குறள் 482' },
   491: { youtubeUrl: 'https://youtube.com/shorts/Yh4RjCisLMM', youtubeTitle: 'தொடங்கற்க எவ்வினையும் எள்ளற்க முற்றும் — இசையில் குறள் 491' },
   501: { youtubeUrl: 'https://youtube.com/shorts/oBTQLWH0Zgc', youtubeTitle: 'அறம்பொருள் இன்பம் உயிரச்சம் நான்கின் — இசையில் குறள் 501' },
+  511: { youtubeUrl: 'https://youtube.com/shorts/AAwbWFjrkbo', youtubeTitle: 'நன்மையும் தீமையும் நாடி நலம்புரிந்த — இசையில் குறள் 511' },
   512: { youtubeUrl: 'https://youtube.com/shorts/I-k1bkJ-YFc', youtubeTitle: 'வாரி பெருக்கி வளம்படுத்து உற்றவை — இசையில் குறள் 512' },
   521: { youtubeUrl: 'https://youtube.com/shorts/_7kTSCUxlOE', youtubeTitle: 'பற்றற்ற கண்ணும் பழைமைபா ராட்டுதல் — இசையில் குறள் 521' },
   530: { youtubeUrl: 'https://youtube.com/shorts/zyaZbEfUzR0', youtubeTitle: 'உழைப்பிரிந்து காரணத்தின் வந்தானை வேந்தன் — இசையில் குறள் 530' },
