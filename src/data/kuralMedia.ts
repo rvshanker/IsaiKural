@@ -124,6 +124,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   471: { youtubeUrl: 'https://youtube.com/shorts/oOHlvo07xRs', youtubeTitle: 'வினைவலியும் தன்வலியும் மாற்றான் வலியும் துணைவலியும் தூக்கிச் செயல்' },
   472: { youtubeUrl: 'https://youtube.com/shorts/5kGKceRpXUU', youtubeTitle: 'ஒல்வ தறிவது அறிந்ததன் கண்தங்கிச் — இசையில் குறள் 472' },
   481: { youtubeUrl: 'https://youtube.com/shorts/7nT_YErl7uQ', youtubeTitle: 'பகல்வெல்லும் கூகையைக் காக்கை இகல்வெல்லும் — இசையில் குறள் 481' },
+  482: { youtubeUrl: 'https://youtube.com/shorts/JW8A1xhZPcE', youtubeTitle: 'பருவத்தோடு ஒட்ட ஒழுகல் திருவினைத் — இசையில் குறள் 482' },
   491: { youtubeUrl: 'https://youtube.com/shorts/Yh4RjCisLMM', youtubeTitle: 'தொடங்கற்க எவ்வினையும் எள்ளற்க முற்றும் — இசையில் குறள் 491' },
   501: { youtubeUrl: 'https://youtube.com/shorts/oBTQLWH0Zgc', youtubeTitle: 'அறம்பொருள் இன்பம் உயிரச்சம் நான்கின் — இசையில் குறள் 501' },
   512: { youtubeUrl: 'https://youtube.com/shorts/I-k1bkJ-YFc', youtubeTitle: 'வாரி பெருக்கி வளம்படுத்து உற்றவை — இசையில் குறள் 512' },
