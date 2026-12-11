@@ -134,6 +134,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   531: { youtubeUrl: 'https://youtube.com/shorts/yTJrnHDZGhM', youtubeTitle: 'இறந்த வெகுளியின் தீதே சிறந்த — இசையில் குறள் 531' },
   532: { youtubeUrl: 'https://youtube.com/shorts/hCnkcQHHuPE', youtubeTitle: 'பொச்சாப்புக் கொல்லும் புகழை அறிவினை நிச்ச நிரப்புக்கொன் றாங்கு' },
   541: { youtubeUrl: 'https://youtube.com/shorts/YjXXrugD2Vs', youtubeTitle: 'ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும் — இசையில் குறள் 541' },
+  542: { youtubeUrl: 'https://youtube.com/shorts/QyzFRwv93HU', youtubeTitle: 'வானோக்கி வாழும் உலகெல்லாம் மன்னவன் — இசையில் குறள் 542' },
   555: { youtubeUrl: 'https://youtube.com/shorts/boTznRhvqJE', youtubeTitle: 'அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே — இசையில் குறள் 555' },
   566: { youtubeUrl: 'https://youtube.com/shorts/DtZr6xP_000', youtubeTitle: 'கடுஞ்சொல்லன் கண்ணிலன் ஆயின் நெடுஞ்செல்வம் — இசையில் குறள் 566' },
   573: { youtubeUrl: 'https://youtube.com/shorts/OMaET7dTc-E', youtubeTitle: 'பண்என்னாம் பாடற்கு இயைபின்றேல் கண்என்னாம் — இசையில் குறள் 573' },
