@@ -131,6 +131,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   512: { youtubeUrl: 'https://youtube.com/shorts/I-k1bkJ-YFc', youtubeTitle: 'வாரி பெருக்கி வளம்படுத்து உற்றவை — இசையில் குறள் 512' },
   521: { youtubeUrl: 'https://youtube.com/shorts/_7kTSCUxlOE', youtubeTitle: 'பற்றற்ற கண்ணும் பழைமைபா ராட்டுதல் — இசையில் குறள் 521' },
   530: { youtubeUrl: 'https://youtube.com/shorts/zyaZbEfUzR0', youtubeTitle: 'உழைப்பிரிந்து காரணத்தின் வந்தானை வேந்தன் — இசையில் குறள் 530' },
+  531: { youtubeUrl: 'https://youtube.com/shorts/yTJrnHDZGhM', youtubeTitle: 'இறந்த வெகுளியின் தீதே சிறந்த — இசையில் குறள் 531' },
   532: { youtubeUrl: 'https://youtube.com/shorts/hCnkcQHHuPE', youtubeTitle: 'பொச்சாப்புக் கொல்லும் புகழை அறிவினை நிச்ச நிரப்புக்கொன் றாங்கு' },
   541: { youtubeUrl: 'https://youtube.com/shorts/YjXXrugD2Vs', youtubeTitle: 'ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும் — இசையில் குறள் 541' },
   555: { youtubeUrl: 'https://youtube.com/shorts/boTznRhvqJE', youtubeTitle: 'அல்லற்பட்டு ஆற்றாது அழுதகண் ணீரன்றே — இசையில் குறள் 555' },
