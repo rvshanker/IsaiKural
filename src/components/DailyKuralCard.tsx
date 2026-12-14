@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Kural } from '../types/kural';
 import { kuralAudio } from '../utils/audioPlayer';
+import { useParimelazhagar } from '../data/parimelazhagar';
 
 interface DailyKuralCardProps {
   kural: Kural;
@@ -32,6 +33,7 @@ export const DailyKuralCard: React.FC<DailyKuralCardProps> = ({
   isDark,
 }) => {
   const [selectedCommentator, setSelectedCommentator] = useState<'muVa' | 'karunanidhi' | 'solomon' | 'parimelazhagar' | 'english'>('muVa');
+  const pari = useParimelazhagar(kural.number, selectedCommentator === 'parimelazhagar');
   const [copied, setCopied] = useState(false);
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [isLoadingAudio, setIsLoadingAudio] = useState(false);
@@ -58,7 +60,7 @@ export const DailyKuralCard: React.FC<DailyKuralCardProps> = ({
         : selectedCommentator === 'solomon'
         ? `சாலமன் பாப்பையா: ${kural.commentaries.solomon}`
         : selectedCommentator === 'parimelazhagar'
-        ? `பரிமேலழகர்: ${kural.commentaries.parimelazhagar}`
+        ? `பரிமேலழகர்: ${pari}`
         : `English: ${kural.commentaries.english || ''}`;
 
     const text = `திருக்குறள் ${kural.number} (${kural.athikaramTamil})\n\n${kural.line1}\n${kural.line2}\n\n${commentary}`;
@@ -75,7 +77,7 @@ export const DailyKuralCard: React.FC<DailyKuralCardProps> = ({
       case 'solomon':
         return kural.commentaries.solomon;
       case 'parimelazhagar':
-        return kural.commentaries.parimelazhagar;
+        return pari;
       case 'english':
         return kural.commentaries.english || 'No English commentary available.';
       case 'muVa':

@@ -4,6 +4,7 @@ import path from 'path';
 import {defineConfig, type Plugin} from 'vite';
 import {KURAL_MEDIA} from './src/data/kuralMedia';
 import {kuralPages} from './seo/kuralPages';
+import {kuralDataSplit} from './seo/kuralDataSplit';
 
 /** Publishes the song list as /kural-media.json so the iPhone app picks up new songs without an App Store update. */
 function songListFile(): Plugin {
@@ -18,7 +19,7 @@ function songListFile(): Plugin {
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss(), songListFile(), kuralPages()],
+    plugins: [react(), tailwindcss(), songListFile(), kuralPages(), kuralDataSplit()],
     resolve: {
       alias: {
         '@': path.resolve(process.cwd(), '.'),
