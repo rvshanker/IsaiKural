@@ -1,5 +1,6 @@
 import { Kural, KuralMedia } from '../types/kural';
-import allKuralsData from './allKurals.json';
+// Parimelazhagar's commentary is left out here and loaded on demand (see ./parimelazhagar.ts)
+import allKuralsData from 'virtual:kurals-core';
 import { KURAL_MEDIA } from './kuralMedia';
 
 // All 1,330 Thirukkurals, with the shared videos/images from kuralMedia.ts merged in

@@ -4,7 +4,7 @@ export interface Commentaries {
   muVa: string;          // மு. வரதராசனார் (Dr. M. Varadarajan)
   karunanidhi: string;   // கலைஞர் மு. கருணாநிதி (Kalaignar)
   solomon: string;       // சாலமன் பாப்பையா (Solomon Pappaiah)
-  parimelazhagar: string;// பரிமேலழகர் (Parimelazhagar)
+  parimelazhagar?: string;// பரிமேலழகர் (Parimelazhagar) — loaded on demand, use useParimelazhagar()
   english?: string;      // English Translation (G.U. Pope / contemporary)
   englishExplanation?: string;
 }

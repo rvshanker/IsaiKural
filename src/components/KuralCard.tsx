@@ -14,6 +14,7 @@ import {
 import { Kural } from '../types/kural';
 import { KuralCouplet } from './KuralCouplet';
 import { kuralAudio } from '../utils/audioPlayer';
+import { useParimelazhagar } from '../data/parimelazhagar';
 
 interface KuralCardProps {
   kural: Kural;
@@ -39,6 +40,7 @@ export const KuralCard: React.FC<KuralCardProps> = ({
   defaultCommentator = 'muVa',
 }) => {
   const [selectedCommentator, setSelectedCommentator] = useState<CommentatorKey>(defaultCommentator);
+  const pari = useParimelazhagar(kural.number, selectedCommentator === 'parimelazhagar' || selectedCommentator === 'all');
   const [copied, setCopied] = useState(false);
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [isLoadingAudio, setIsLoadingAudio] = useState(false);
@@ -57,10 +59,10 @@ export const KuralCard: React.FC<KuralCardProps> = ({
     if (selectedCommentator === 'muVa') commentaryText = `மு.வ: ${kural.commentaries.muVa}`;
     else if (selectedCommentator === 'karunanidhi') commentaryText = `கலைஞர்: ${kural.commentaries.karunanidhi}`;
     else if (selectedCommentator === 'solomon') commentaryText = `பாப்பையா: ${kural.commentaries.solomon}`;
-    else if (selectedCommentator === 'parimelazhagar') commentaryText = `பரிமேலழகர்: ${kural.commentaries.parimelazhagar}`;
+    else if (selectedCommentator === 'parimelazhagar') commentaryText = `பரிமேலழகர்: ${pari}`;
     else if (selectedCommentator === 'english') commentaryText = `English: ${kural.commentaries.english || ''}`;
     else {
-      commentaryText = `மு.வ: ${kural.commentaries.muVa}\nகலைஞர்: ${kural.commentaries.karunanidhi}\nபாப்பையா: ${kural.commentaries.solomon}\nபரிமேலழகர்: ${kural.commentaries.parimelazhagar}`;
+      commentaryText = `மு.வ: ${kural.commentaries.muVa}\nகலைஞர்: ${kural.commentaries.karunanidhi}\nபாப்பையா: ${kural.commentaries.solomon}\nபரிமேலழகர்: ${pari}`;
     }
 
     const textToCopy = `திருக்குறள் ${kural.number} (${kural.athikaramTamil})\n\n${kural.line1}\n${kural.line2}\n\n${commentaryText}`;
@@ -318,7 +320,7 @@ export const KuralCard: React.FC<KuralCardProps> = ({
                 </span>
               </div>
               <p className="text-sm leading-relaxed font-tamil-serif text-[#2C2721] dark:text-[#DFD7CC]">
-                {kural.commentaries.parimelazhagar}
+                {pari}
               </p>
             </div>
           )}

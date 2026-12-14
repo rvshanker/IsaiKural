@@ -8,6 +8,7 @@ import { kuralAudio } from '../utils/audioPlayer';
 import { AUDIO_ENABLED } from '../config';
 import { shareKural } from '../utils/native';
 import { loadWordMeanings } from '../data/wordMeanings';
+import { useParimelazhagar } from '../data/parimelazhagar';
 
 interface KuralDetailModalProps {
   kural: Kural | null;
@@ -51,6 +52,7 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
   const [selectedCommentator, setSelectedCommentator] = useState<
     'muVa' | 'karunanidhi' | 'solomon' | 'parimelazhagar' | 'english' | 'all'
   >('all');
+  const pari = useParimelazhagar(kural?.number, selectedCommentator === 'all' || selectedCommentator === 'parimelazhagar');
   const [shareNote, setShareNote] = useState("");
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [isLoadingAudio, setIsLoadingAudio] = useState(false);
@@ -358,13 +360,13 @@ export const KuralDetailModal: React.FC<KuralDetailModalProps> = ({
                 </div>
               )}
 
-              {(selectedCommentator === 'all' || selectedCommentator === 'parimelazhagar') && kural.commentaries.parimelazhagar && (
+              {(selectedCommentator === 'all' || selectedCommentator === 'parimelazhagar') && pari && (
                 <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#1B1F1C] border border-[#E7E2D4] dark:border-[#2F3833] shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
                   <h5 className="font-tamil-sans text-[13px] font-bold text-[#9A6B12] dark:text-[#E3B866] mb-1.5">
                     பரிமேலழகர் · பழைய உரை
                   </h5>
                   <p className="text-[16px] font-tamil-sans text-[#22302A] dark:text-stone-200 leading-[1.8]">
-                    {kural.commentaries.parimelazhagar}
+                    {pari}
                   </p>
                 </div>
               )}
