@@ -144,6 +144,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   591: { youtubeUrl: 'https://youtube.com/shorts/v6i_LhoHgbI', youtubeTitle: 'உடையர் எனப்படுவது ஊக்கம் அஃதில்லார் — இசையில் குறள் 591' },
   600: { youtubeUrl: 'https://youtube.com/shorts/kWYljVzn-xA', youtubeTitle: 'உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார் — இசையில் குறள் 600' },
   601: { youtubeUrl: 'https://youtube.com/shorts/u79us44QmdA', youtubeTitle: 'குடியென்னும் குன்றா விளக்கம் — இசையில் குறள் 601' },
+  602: { youtubeUrl: 'https://youtube.com/shorts/LpD64GkRTbw', youtubeTitle: 'மடியை மடியா ஒழுகல் குடியைக் — இசையில் குறள் 602' },
   614: { youtubeUrl: 'https://youtu.be/NIr0YIl1Ce8', youtubeTitle: 'தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை வாளாண்மை போலக் கெடும்' },
   621: { youtubeUrl: 'https://youtube.com/shorts/YtUMs6Vuqz0', youtubeTitle: 'இடுக்கண் வருங்கால் நகுக — இசையில் குறள் 621' },
   631: { youtubeUrl: 'https://youtube.com/shorts/mJn5hx0F2R0', youtubeTitle: 'கருவியும் காலமும் செய்கையும் செய்யும் — இசையில் குறள் 631' },
