@@ -150,6 +150,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   621: { youtubeUrl: 'https://youtube.com/shorts/YtUMs6Vuqz0', youtubeTitle: 'இடுக்கண் வருங்கால் நகுக — இசையில் குறள் 621' },
   622: { youtubeUrl: 'https://youtube.com/shorts/e_0antC_tGo', youtubeTitle: 'வெள்ளத் தனைய இடும்பை அறிவுடையான் — இசையில் குறள் 622' },
   631: { youtubeUrl: 'https://youtube.com/shorts/mJn5hx0F2R0', youtubeTitle: 'கருவியும் காலமும் செய்கையும் செய்யும் — இசையில் குறள் 631' },
+  632: { youtubeUrl: 'https://youtube.com/shorts/nxvGEuueJKI', youtubeTitle: 'வன்கண் குடிகாத்தல் கற்றறிதல் — இசையில் குறள் 632' },
   641: { youtubeUrl: 'https://youtube.com/shorts/JIo7ZHRwEIg', youtubeTitle: 'நாநலம் என்னும் நலனுடைமை அந்நலம் — இசையில் குறள் 641' },
   651: { youtubeUrl: 'https://youtube.com/shorts/qPFVMYTMH7A', youtubeTitle: 'துணைநலம் ஆக்கம் த்ருஉம் வினைநலம் வேண்டிய எல்லாந் தரும்' },
   666: { youtubeUrl: 'https://youtube.com/shorts/mgcaK2duyms', youtubeTitle: 'எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் — இசையில் குறள் 666' },
