@@ -148,7 +148,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   611: { youtubeUrl: 'https://youtube.com/shorts/yVoR9_LYOmE', youtubeTitle: 'அருமை உடைத்தென்று அசாவாமை வேண்டும் — இசையில் குறள் 611' },
   614: { youtubeUrl: 'https://youtu.be/NIr0YIl1Ce8', youtubeTitle: 'தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை வாளாண்மை போலக் கெடும்' },
   621: { youtubeUrl: 'https://youtube.com/shorts/YtUMs6Vuqz0', youtubeTitle: 'இடுக்கண் வருங்கால் நகுக — இசையில் குறள் 621' },
-  622: { youtubeUrl: 'https://youtube.com/shorts/DTh6CVlAygw', youtubeTitle: 'வெள்ளத் தனைய இடும்பை அறிவுடையான் — இசையில் குறள் 622' },
+  622: { youtubeUrl: 'https://youtube.com/shorts/e_0antC_tGo', youtubeTitle: 'வெள்ளத் தனைய இடும்பை அறிவுடையான் — இசையில் குறள் 622' },
   631: { youtubeUrl: 'https://youtube.com/shorts/mJn5hx0F2R0', youtubeTitle: 'கருவியும் காலமும் செய்கையும் செய்யும் — இசையில் குறள் 631' },
   641: { youtubeUrl: 'https://youtube.com/shorts/JIo7ZHRwEIg', youtubeTitle: 'நாநலம் என்னும் நலனுடைமை அந்நலம் — இசையில் குறள் 641' },
   651: { youtubeUrl: 'https://youtube.com/shorts/qPFVMYTMH7A', youtubeTitle: 'துணைநலம் ஆக்கம் த்ருஉம் வினைநலம் வேண்டிய எல்லாந் தரும்' },
