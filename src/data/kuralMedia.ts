@@ -154,6 +154,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   642: { youtubeUrl: 'https://youtube.com/shorts/aubB5L_VOAo', youtubeTitle: 'ஆக்கமுங் கேடும் அதனால் வருதலால் — இசையில் குறள் 642' },
   641: { youtubeUrl: 'https://youtube.com/shorts/JIo7ZHRwEIg', youtubeTitle: 'நாநலம் என்னும் நலனுடைமை அந்நலம் — இசையில் குறள் 641' },
   651: { youtubeUrl: 'https://youtube.com/shorts/qPFVMYTMH7A', youtubeTitle: 'துணைநலம் ஆக்கம் த்ருஉம் வினைநலம் வேண்டிய எல்லாந் தரும்' },
+  652: { youtubeUrl: 'https://youtube.com/shorts/7PaSSKdholw', youtubeTitle: 'என்றும் ஒருவுதல் வேண்டும் புகழொடு — இசையில் குறள் 652' },
   666: { youtubeUrl: 'https://youtube.com/shorts/mgcaK2duyms', youtubeTitle: 'எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் — இசையில் குறள் 666' },
   671: { youtubeUrl: 'https://youtu.be/zO6jkO6nahI', youtubeTitle: 'சூழ்ச்சி முடிவு துணிவெய்தல் அத்துணிவு தாழ்ச்சியுள் தங்குதல் தீது' },
   681: { youtubeUrl: 'https://youtube.com/shorts/kVBb99NH7S0', youtubeTitle: 'அன்புடைமை ஆன்ற குடிப்பிறத்தல் வேந்தவாம் பண்புடைமை தூதுரைப்பான் பண்பு' },
