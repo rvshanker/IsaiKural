@@ -160,6 +160,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   671: { youtubeUrl: 'https://youtu.be/zO6jkO6nahI', youtubeTitle: 'சூழ்ச்சி முடிவு துணிவெய்தல் அத்துணிவு தாழ்ச்சியுள் தங்குதல் தீது' },
   672: { youtubeUrl: 'https://youtu.be/S-dm7YpVT2M', youtubeTitle: 'தூங்குக தூங்கிச் செயற்பால தூங்கற்க — இசையில் குறள் 672' },
   681: { youtubeUrl: 'https://youtube.com/shorts/kVBb99NH7S0', youtubeTitle: 'அன்புடைமை ஆன்ற குடிப்பிறத்தல் வேந்தவாம் பண்புடைமை தூதுரைப்பான் பண்பு' },
+  682: { youtubeUrl: 'https://youtube.com/shorts/_BVIJZRx5hA', youtubeTitle: 'அன்பறிவு ஆராய்ந்த சொல்வன்மை — இசையில் குறள் 682' },
   691: { youtubeUrl: 'https://youtube.com/shorts/4ZZT3H8dgsI', youtubeTitle: 'அகலாது அணுகாது தீக்காய்வார் போல்க இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்' },
   701: { youtubeUrl: 'https://youtube.com/shorts/9_rllnpZnBw', youtubeTitle: 'கூறாமை நோக்கக் குறிப்பறிவான் எஞ்ஞான்றும் — இசையில் குறள் 701' },
   715: { youtubeUrl: 'https://youtube.com/shorts/ijt3XvnPMgQ', youtubeTitle: 'நன்றென்ற வற்றுள்ளும் நன்றே முதுவருள் முந்து கிளவாச் செறிவு' },
