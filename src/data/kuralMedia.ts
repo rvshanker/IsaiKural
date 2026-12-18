@@ -207,6 +207,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   1081: { youtubeUrl: 'https://youtube.com/shorts/IuG-BcxNLc4', youtubeTitle: 'அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை — இசையில் குறள் 1081' },
   1084: { youtubeUrl: 'https://youtube.com/shorts/vGJLHcN3F6w', youtubeTitle: 'கண்டார் உயிருண்ணும் தோற்றத்தால் பெண்டகைப் — இசையில் குறள் 1084' },
   1092: { youtubeUrl: 'https://youtube.com/shorts/vzrgBIheAOI', youtubeTitle: 'கண்களவு கொள்ளும் சிறுநோக்கம் காமத்தில் — இசையில் குறள் 1092' },
+  1094: { youtubeUrl: 'https://youtu.be/x1hbnEW93a4', youtubeTitle: 'யான்நோக்கும் காலை நிலன்நோக்கும் — இசையில் குறள் 1094' },
   1101: { youtubeUrl: 'https://youtube.com/shorts/46_-kEtUEA0', youtubeTitle: 'கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும் — இசையில் குறள் 1101' },
   1102: { youtubeUrl: 'https://youtube.com/shorts/v3x2jp1DpSs', youtubeTitle: 'பிணிக்கு மருந்து பிறமன் அணியிழை — இசையில் குறள் 1102' },
   1111: { youtubeUrl: 'https://youtube.com/shorts/I2l1z978v9A', youtubeTitle: 'நன்னீரை வாழி அனிச்சமே நின்னினும் மென்னீரள் யாம்வீழ் பவள்' },
