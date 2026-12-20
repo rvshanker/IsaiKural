@@ -165,6 +165,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   691: { youtubeUrl: 'https://youtube.com/shorts/4ZZT3H8dgsI', youtubeTitle: 'அகலாது அணுகாது தீக்காய்வார் போல்க இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்' },
   692: { youtubeUrl: 'https://youtu.be/RXccC3-MYz8', youtubeTitle: 'மன்னர் விழைப விழையாமை மன்னரால் — இசையில் குறள் 692' },
   701: { youtubeUrl: 'https://youtube.com/shorts/9_rllnpZnBw', youtubeTitle: 'கூறாமை நோக்கக் குறிப்பறிவான் எஞ்ஞான்றும் — இசையில் குறள் 701' },
+  702: { youtubeUrl: 'https://youtube.com/shorts/u5LlHWHLSIA', youtubeTitle: 'ஐயப் படாஅது அகத்தது உணர்வானைத் — இசையில் குறள் 702' },
   715: { youtubeUrl: 'https://youtube.com/shorts/ijt3XvnPMgQ', youtubeTitle: 'நன்றென்ற வற்றுள்ளும் நன்றே முதுவருள் முந்து கிளவாச் செறிவு' },
   722: { youtubeUrl: 'https://youtube.com/shorts/jKdUM_4jcgQ', youtubeTitle: 'கற்றாருள் கற்றார் எனப்படுவர் கற்றார்முன் கற்ற செலச்சொல்லு வார்' },
   738: { youtubeUrl: 'https://youtube.com/shorts/cB4twUotpKA', youtubeTitle: 'பிணியின்மை செல்வம் விளைவின்பம் ஏமம் — இசையில் குறள் 738' },
