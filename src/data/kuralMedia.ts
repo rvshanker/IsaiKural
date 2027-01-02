@@ -144,6 +144,7 @@ export const KURAL_MEDIA: Record<number, KuralMedia> = {
   566: { youtubeUrl: 'https://youtube.com/shorts/DtZr6xP_000', youtubeTitle: 'கடுஞ்சொல்லன் கண்ணிலன் ஆயின் நெடுஞ்செல்வம் — இசையில் குறள் 566' },
   571: { youtubeUrl: 'https://youtube.com/shorts/pUyF7wG0QIc', youtubeTitle: 'கண்ணோட்டம் என்னும் கழிபெருங் காரிகை — இசையில் குறள் 571' },
   573: { youtubeUrl: 'https://youtube.com/shorts/OMaET7dTc-E', youtubeTitle: 'பண்என்னாம் பாடற்கு இயைபின்றேல் கண்என்னாம் — இசையில் குறள் 573' },
+  581: { youtubeUrl: 'https://youtube.com/shorts/SS8DWAmMMls', youtubeTitle: 'ஒற்றும் உரைசான்ற நூலும் இவையிரண்டும் — இசையில் குறள் 581' },
   582: { youtubeUrl: 'https://youtube.com/shorts/XOoRqffRrTo', youtubeTitle: 'எல்லார்க்கும் எல்லாம் நிகழ்பவை எஞ்ஞான்றும் — இசையில் குறள் 582' },
   591: { youtubeUrl: 'https://youtube.com/shorts/v6i_LhoHgbI', youtubeTitle: 'உடையர் எனப்படுவது ஊக்கம் அஃதில்லார் — இசையில் குறள் 591' },
   596: { youtubeUrl: 'https://youtu.be/AQWS-CFVh_o', youtubeTitle: 'உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது — இசையில் குறள் 596' },
